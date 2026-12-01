@@ -11,6 +11,12 @@
   <a href="mailto:sabihali1k99@gmail.com">✉️ Email</a>
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Sabih0199&color=c8f26b&style=flat" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/Sabih0199?style=flat&logo=github&color=c8f26b&labelColor=0b0c0e" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/Sabih0199?style=flat&logo=github&color=c8f26b&labelColor=0b0c0e" alt="Stars" />
+</p>
+
 ---
 
 ### 🚀 About me
@@ -46,13 +52,6 @@
 | [SwiftSales](https://swiftsales.io/) | AI-powered sales platform (CRM + invoicing) | SaaS |
 
 ➡️ **More on my [portfolio](https://hiresabih.vercel.app/)**
-
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Sabih0199&show_icons=true&theme=tokyonight&hide_border=true" alt="Sabih's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sabih0199&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
 
 ### 🤝 Let's connect
 
