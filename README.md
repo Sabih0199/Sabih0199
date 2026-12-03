@@ -48,8 +48,7 @@
 | --- | --- | --- |
 | [DInvoices](https://dinvoices.com/) | FBR-compliant digital invoicing platform (co-founder) | SaaS |
 | [YallaMotor](https://www.yallamotor.com/) | Car marketplace across the Middle East | Next.js · React |
-| [BuoyIT](https://www.buoyit.com/) | Managed IT for small businesses | Next.js |
-| [SwiftSales](https://swiftsales.io/) | AI-powered sales platform (CRM + invoicing) | SaaS |
+| [BuoyIT](https://www.buoyit.com/) | Managed IT for small businesses | Next.ja
 
 ➡️ **More on my [portfolio](https://hiresabih.vercel.app/)**
 
